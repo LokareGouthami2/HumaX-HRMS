@@ -1,0 +1,24 @@
+{
+  "name": "humax-hrms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HumaX HRMS — Empowering People. Simplifying Work. Full-stack customizable HR management application.",
+  "author": "Gouthami Lokare",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "db:generate": "npm --prefix server run db:generate",
+    "db:migrate": "npm --prefix server run db:migrate",
+    "db:push": "npm --prefix server run db:push",
+    "db:seed": "npm --prefix server run db:seed",
+    "db:init": "npm run db:generate && npm run db:migrate && npm run db:seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently -n API,WEB -c blue,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "test": "npm --prefix server test"
+  },
+  "devDependencies": {
+    "concurrently": "8.2.2"
+  }
+}
