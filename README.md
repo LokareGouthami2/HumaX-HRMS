@@ -1,107 +1,148 @@
-# HumaX HRMS
+<div align="center">
+  <img src="docs/screenshots/hero.jpg" alt="HumaX HRMS — Ananta Bodha Labs" width="100%" />
 
-**Tagline:** *Empowering People. Simplifying Work.*  
-**Developer:** Gouthami Lokare (Freelance Software Developer)  
-**Category:** Workforce Management & Business Automation  
-**Project Type:** AI-assisted freelance software product demonstration
+  <h1>HumaX HRMS</h1>
+  <p><strong>Empowering People. Simplifying Work.</strong></p>
+  <p>A full-stack workforce management and HR automation platform built by Gouthami Lokare at Ananta Bodha Labs.</p>
 
-> **Fictional Demonstration Notice:**  
-> All company and employee data in this repository represents **Nexora Digital Technologies Pvt. Ltd.**, a fictional startup created strictly for demonstration purposes. Nexora is not a real paying client, and all salaries, payslips, emails (`@nexora.example`), and analytics are synthetic.
+  <p>
+    <a href="https://humax-hrms.onrender.com/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20Demo-Explore%20HumaX-2563eb?style=for-the-badge"></a>
+    <img alt="Demo data only" src="https://img.shields.io/badge/Data-Fictional%20Demo-eab308?style=for-the-badge">
+    <img alt="12 acceptance test suites passed locally" src="https://img.shields.io/badge/Tests-12%20Passed-16a34a?style=for-the-badge">
+  </p>
+</div>
 
 ---
 
-## Product Overview
+## 🚀 About the Project
 
-HumaX HRMS replaces fragmented spreadsheets, messaging-app leave requests, manual payroll formulas, and scattered folders with a unified full-stack digital HR workspace. It supports the entire employee lifecycle with server-side Role-Based Access Control (RBAC), database transactions, and rule-based workforce analytics—without requiring any paid APIs or external cloud databases.
+HumaX HRMS brings employee management, attendance, leave approvals, recruitment, payroll and workforce analytics into one unified workspace. It is designed as a customizable software product demonstration for startups and growing businesses that want to replace scattered spreadsheets, manual processes and disconnected HR tools.
 
-## Fictional Nexora Business Case
+The application was built as an AI-assisted freelance portfolio project by **Gouthami Lokare**, with a React frontend, an Express REST API, Prisma ORM and SQLite. It is deployed as a full-stack web service on Render.
 
-Nexora expanded from 5 employees in March 2023 to **48 employees across 6 departments** (`EXEC: 3`, `ENG: 23`, `HR: 4`, `PROD: 6`, `SALES: 7`, `FIN: 5`). HumaX centralizes:
-- Employee directory, 9-tab profiles, and interactive reporting org chart
-- IST (`Asia/Kolkata`) attendance check-in/check-out, late detection (>9:15 AM), and regularization
-- Transactional leave requests, overlap/balance validation, and reporting-manager approvals
-- Recruitment ATS with 5 active openings, 35 fictional candidates, Kanban pipeline, rule-based skill matching, and 1-click hire-to-employee conversion
-- Structured 11-step onboarding checklists and soft-deactivation offboarding
-- Illustrative monthly payroll calculations (50% Basic, 20% HRA, 25% Special, 5% Other; 5% illustrative deduction + unpaid leave deduction) and printable payslips
-- Performance goals/reviews, asset inventory, HR helpdesk tickets, announcements, company calendar, and HumaX Copilot
+**[Launch the live application →](https://humax-hrms.onrender.com/)**
 
-## Technology Stack
+> [!IMPORTANT]
+> Nexora Digital Technologies Pvt. Ltd. is a fictional company created exclusively for this demonstration. The 48 employees, 6 departments, 5 open jobs, 35 candidates, salaries, attendance and other records are synthetic. This is not a live client deployment or a statutory payroll system.
 
-- **Frontend:** React 18.3.1, Vite 5.4.11, React Router 6.28.0, Recharts 2.15.0, Lucide React 0.468.0, custom CSS theme system (Dark & Light modes, zero Tailwind)
-- **Backend:** Node.js v20.20.0, Express 4.21.2, Zod 3.24.1, Helmet, CORS, Express Rate Limit
-- **Database & ORM:** SQLite + Prisma 5.22.0
-- **Auth & Security:** JWT (`jsonwebtoken`), `bcryptjs`, HTTP-only cookies + Bearer header support, server-side RBAC, audit logging
-- **Intelligent Assistant:** Rule-based DB analytics by default + optional `GEMINI_API_KEY` backend integration
+## 🖼️ Product walkthrough
 
-## Architecture Diagram
+Screenshots below were captured from the deployed HumaX application, not generated UI mockups.
 
+### Product overview
+![Live HumaX landing page](docs/screenshots/landing.jpg)
+
+### Secure role-based access
+![HumaX demo login page](docs/screenshots/login.jpg)
+
+### Executive dashboard
+![CEO dashboard with workforce analytics](docs/screenshots/dashboard.jpg)
+
+### Recruitment & applicant tracking
+![Recruitment ATS Kanban board](docs/screenshots/recruitment.jpg)
+
+### HumaX Copilot
+![Copilot with real rule-based database results](docs/screenshots/copilot.jpg)
+
+## ✨ Key features
+
+| Module | What it does |
+|---|---|
+| Employee lifecycle | Centralized directory, employee profiles, reporting hierarchy, onboarding and offboarding. |
+| Attendance | IST check-in/check-out, late detection, attendance calendar and regularization workflow. |
+| Leave management | Leave balances, overlap validation, manager approvals and transactional updates. |
+| Recruitment ATS | Job openings, candidate pipeline, interview tracking, transparent rule-based matching and human-reviewed hiring. |
+| Payroll & payslips | Illustrative salary components, unpaid leave deductions and printable payslips. |
+| Workforce analytics | Database-driven KPIs, attendance trends, department headcount and payroll charts. |
+| HumaX Copilot | Answers authorized workforce questions from real demo database records; optional Gemini commentary when configured. |
+| Workplace operations | Performance goals, assets, helpdesk, announcements, calendar and company customization. |
+
+## 🔐 Try all four demo roles
+
+Open the [demo login page](https://humax-hrms.onrender.com/login) and select a one-click role.
+
+| Role | Experience |
+|---|---|
+| CEO / Super Admin | Executive KPIs, company-wide payroll, settings and audit logs. |
+| HR Manager | Manage employees, attendance, leave, recruitment, payroll and tickets. |
+| Department Manager | Team dashboard, approvals and goals with restricted salary access. |
+| Employee | Personal attendance, leave, payslips, goals and helpdesk. |
+
+Authorization is enforced on the backend using JWT, bcrypt password hashing, HTTP-only cookies and role-based access control (RBAC), rather than only hiding frontend screens.
+
+## 🧰 Technology stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, Vite, React Router, Recharts, Lucide React, custom CSS |
+| Backend | Node.js, Express, REST APIs, Zod validation |
+| Database | SQLite, Prisma ORM, database transactions |
+| Authentication | JWT, bcryptjs, HTTP-only cookies, server-side RBAC |
+| Security | Helmet, CORS, rate limiting, audit logging |
+| Intelligence | Rule-based database analytics; optional Gemini API integration |
+| Deployment | Render, GitHub |
+
+## 🏗️ System architecture
+
+```mermaid
+flowchart TD
+    A[React + Vite frontend] -->|REST API and JWT| B[Express backend]
+    B --> C[Authentication, RBAC and validation]
+    C --> D[HR business modules and Copilot]
+    D --> E[Prisma ORM]
+    E --> F[(SQLite demo database)]
 ```
-[ React + Vite Client (localhost:5173) ]
-               |  REST / JSON + HTTP-only JWT Cookie
-               v
-[ Express API Server (localhost:5000) ]
-   |-- Auth & RBAC Middleware (auth.js)
-   |-- Zod Input Validation & Error Handler
-   |-- Business Routes (employees, attendance, leave, recruitment, payroll, copilot...)
-               |  Prisma ORM (prisma/schema.prisma)
-               v
-[ SQLite Database (server/prisma/dev.db) ]
-```
 
-## Quick Local Installation & Run
+On Render, Express serves both the compiled frontend and REST endpoints on the same HTTPS origin. HumaX Copilot defaults to deterministic, permission-aware database analytics; Gemini is an optional backend integration and is not required for the public demo.
 
-```powershell
-# 1. Install all dependencies
+## ⚙️ Run locally
+
+Prerequisites: Node.js and npm. From the repository root:
+
+```bash
 npm run install:all
-
-# 2. Initialize Prisma, run SQLite migration, and seed 48 Nexora employees
+cp server/.env.example server/.env
 npm run db:init
-
-# 3. Start both backend (5000) and frontend (5173) in one command
 npm run dev
 ```
 
-Open `http://localhost:5173` in your browser. See [docs/LOCAL_SETUP.md](docs/LOCAL_SETUP.md) for detailed beginner PowerShell steps.
+Set a strong, unique `JWT_SECRET` in `server/.env`. Never commit real credentials or production data.
 
-## Demo Login Accounts (Fictional Data Only)
+- Frontend: `http://localhost:5173`
+- API: `http://localhost:5000/api/health`
 
-On `/login`, click any of the four one-click demo buttons, or sign in manually with password `Nexora@2026`:
+The database initialization seeds the fictional demo workspace and resets existing demo records. Use it only with a disposable local database.
 
-| Role | Name | Email | Scope |
-|---|---|---|---|
-| `SUPER_ADMIN` | Arjun Mehta (CEO) | `arjun.mehta@nexora.example` | Company-wide KPIs, payroll, settings, audit logs |
-| `HR_MANAGER` | Priya Sharma | `priya.sharma@nexora.example` | Employee CRUD, attendance, leave, ATS, payroll, helpdesk |
-| `DEPARTMENT_MANAGER` | Aditya Kumar | `aditya.kumar@nexora.example` | Engineering team dashboard, approvals, goals (no team salaries) |
-| `EMPLOYEE` | Neha Patel | `neha.patel@nexora.example` | Self check-in/out, leave, own payslips, goals, tickets |
+## ✅ Testing & validation
 
-## Testing
-
-```powershell
+```bash
 npm test
 ```
 
-See [docs/TEST_REPORT.md](docs/TEST_REPORT.md) for executed tests and results.
+All 12 existing acceptance test suites passed in local deployment validation, covering demo authentication, RBAC, reporting relationships, dashboard metrics, employee search, attendance, leave approval, recruitment conversion, payroll calculations and Copilot permissions. The public deployment was separately checked for HTTP health, database summary and all four role logins.
 
-## Folder Structure
+## 📁 Repository structure
 
-```
+```text
 HumaX-HRMS/
-├── client/          # React + Vite frontend
-├── server/          # Express + Prisma + SQLite backend & tests
-├── docs/            # Setup, GitHub, Beginner Explanation, Demo & Interview guides
-├── package.json     # Root monorepo scripts
-├── TASKS.md         # Phase-by-phase build tracker
+├── client/             React + Vite frontend
+├── server/             Express API, Prisma schema, seed and tests
+├── docs/screenshots/   Brand cover and real product screenshots
+├── package.json        Root scripts
+├── TASKS.md            Build tracker
 └── README.md
 ```
 
-## Security & Limitations
+## 📌 Demo limitations
 
-- Illustrative payroll calculations are for demonstration only and do not implement Indian statutory PF/ESI/TDS compliance.
-- Public demo buttons authenticate synthetic demo accounts only; never use demo mode with real production employee records.
-- SQLite is ideal for local demos and small single-node deployments; PostgreSQL is recommended for multi-instance cloud scaling.
+- Public demo accounts and records are fictional and must never be used with real employee information.
+- Payroll calculations illustrate workflow automation; they do not implement statutory Indian PF, ESI or TDS compliance.
+- Render free hosting can take time to wake up; SQLite changes are not guaranteed to persist across restarts or redeploys.
+- A production client deployment would require private access, persistent storage, backups and appropriate security and compliance reviews.
 
-## Capturing Real Screenshots for Your Portfolio
+---
 
-1. Start the app with `npm run dev` and open `http://localhost:5173`.
-2. Capture the Landing Page (`/`), Login Page (`/login`), CEO Dashboard (`/dashboard` as Arjun Mehta), Org Chart (`/org-chart`), Kanban ATS (`/recruitment`), and Printable Payslip (`/payroll`).
-3. On Windows, press `Win + Shift + S` to capture clean PNG screenshots and place them in a `docs/screenshots/` folder.
+<div align="center">
+  <strong>Developed by Gouthami Lokare · Ananta Bodha Labs</strong><br>
+  <a href="https://humax-hrms.onrender.com/">Live Demo</a> · <a href="https://github.com/LokareGouthami2">GitHub Profile</a>
+</div>
