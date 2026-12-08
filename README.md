@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="docs/screenshots/hero.jpg" alt="HumaX HRMS — Ananta Bodha Labs" width="100%" />
+  <img src="docs/screenshots/hero.jpg" alt="HumaX HRMS — Ananta Bodha Tech" width="100%" />
 
   <h1>HumaX HRMS</h1>
   <p><strong>Empowering People. Simplifying Work.</strong></p>
-  <p>A full-stack workforce management and HR automation platform built by Gouthami Lokare at Ananta Bodha Labs.</p>
+  <p>A full-stack workforce management and HR automation platform built by Gouthami Lokare at Ananta Bodha Tech.</p>
 
   <p>
     <a href="https://humax-hrms.onrender.com/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20Demo-Explore%20HumaX-2563eb?style=for-the-badge"></a>
@@ -18,7 +18,7 @@
 
 HumaX HRMS brings employee management, attendance, leave approvals, recruitment, payroll and workforce analytics into one unified workspace. It is designed as a customizable software product demonstration for startups and growing businesses that want to replace scattered spreadsheets, manual processes and disconnected HR tools.
 
-The application was built as an AI-assisted freelance portfolio project by **Gouthami Lokare**, with a React frontend, an Express REST API, Prisma ORM and SQLite. It is deployed as a full-stack web service on Render.
+The application was built as an AI-assisted freelance portfolio project by **Gouthami Lokare at Ananta Bodha Tech**, with a React frontend, an Express REST API, Prisma ORM and SQLite. It is deployed as a full-stack web service on Render.
 
 **[Launch the live application →](https://humax-hrms.onrender.com/)**
 
@@ -143,6 +143,6 @@ HumaX-HRMS/
 ---
 
 <div align="center">
-  <strong>Developed by Gouthami Lokare · Ananta Bodha Labs</strong><br>
+  <strong>Developed by Gouthami Lokare · Ananta Bodha Tech</strong><br>
   <a href="https://humax-hrms.onrender.com/">Live Demo</a> · <a href="https://github.com/LokareGouthami2">GitHub Profile</a>
 </div>
